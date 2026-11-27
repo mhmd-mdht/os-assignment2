@@ -12,4 +12,14 @@ the os scheduler decides which process gets the CPU first
 5.third branch else is for when fork() fails
 
 
+Exercise5
+1.nm output for "hello"
+in file1.o T next to hello meaning the function hello is defined 
+in file2.o U next to hello meaning the function hello is undefined
+
+2.error text for undefined reference when i ran gcc file2.o -o test i got this error: undefined reerence to "hello" collect2:errror:id returned 1 exit status
+the linker couldn't find the definition for hello to nonnect it with the main function
+
+3.the linker takes object files(.o) and cobines them into one single executble file it looks for any callled functions and matches them with their definitions from other files so the program funs perfectly
+
 
