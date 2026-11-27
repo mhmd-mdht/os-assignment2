@@ -1,0 +1,15 @@
+Exercise1
+1.it print two lines.
+because fork() creates a copy of the current processs so you end up with two processes running the same code parent and child
+
+2.parent process is always first
+the os scheduler decides which process gets the CPU first
+
+3.yes, there is a direct relationshi the child's PID is usually the parent's PID+1
+
+4.the child execute after the fork() call not start from main()
+
+5.third branch else is for when fork() fails
+
+
+
