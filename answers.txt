@@ -38,3 +38,17 @@ the loader runs at run time it loads the executalble and its requied shared libr
 3.when i complied with -static,the ldd command showed "not a dynamic executable"
 Also the file size become much bigger this happpened because the static build copies all the library code like libc directly inside the executable file. so,it doesn't need to search for shared libraties at run time
 
+
+
+Makefile Explanation:
+variables:i used CC = gcc and CFLAGS = -wall this makes it easy to change the compiler or flage in one place
+
+rules: each rule has a target, dependencies, and a command
+
+clean rule; it removes all executables and .o files using rm -f to keep the folder clear
+
+run rule: it depends on all to make sure everything is built first, then it runs the three programs one by one.
+
+.PHONY: it tells make the all,clean,and run are just names,so make will always run their commands even if a file with the same name exitst
+
+how make works:make compares the modification time of the source files and the executables .if the source file is newer,it rebuilds only that specific part. if nothing changed, it says "up to date" and does nothing
