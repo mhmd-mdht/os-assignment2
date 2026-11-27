@@ -23,3 +23,18 @@ the linker couldn't find the definition for hello to nonnect it with the main fu
 3.the linker takes object files(.o) and cobines them into one single executble file it looks for any callled functions and matches them with their definitions from other files so the program funs perfectly
 
 
+
+Exercise6
+1.ldd output and the printf library:
+when i ran ldd simple_program it showed these lines:
+linux-vdso.so.1
+libs.so.6 =>/user/lib/x86-linux=gnu/libc.so.6
+/lib64/id-linux-x86-64.so.2
+the library that contains the code for printf is libc.so.6
+
+2.the linker runs at build time it combines our object files into one executable
+the loader runs at run time it loads the executalble and its requied shared libraries from the hard disk into the RAM so the program can run
+
+3.when i complied with -static,the ldd command showed "not a dynamic executable"
+Also the file size become much bigger this happpened because the static build copies all the library code like libc directly inside the executable file. so,it doesn't need to search for shared libraties at run time
+
